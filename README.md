@@ -33,20 +33,21 @@
 
 ---
 
-### 🧩 Featured Public Projects
+### 🧩 Selected Platforms & Case Studies
+> *Source repositories are kept private for client and IP protection. Live demos and architecture walkthroughs are available on request.*
 
-| Project | Stack | Highlights |
+| Platform | Stack | Highlights |
 | :--- | :--- | :--- |
-| [**CartVantage**](https://github.com/SH4RTH4K/CartVantage) | `Laravel 13` · `React 19` · `Inertia 3` · `Tailwind 4` · `MySQL` | Full commerce operations workspace: storefront, bulk catalog review, Steadfast/Pathao/RedX couriers, IP/device/phone fraud controls, abandoned cart recovery & staff RBAC |
-| [**RemediQ (`Clinic-System`)**](https://github.com/SH4RTH4K/Clinic-System) | `Laravel 13` · `React 18` · `Inertia 2` · `Tailwind` · `PHPUnit` | Dual-mode Homeopathy & Allopathy Clinical EHR: repertory grading, immutable prescriptions, bilingual EN/BN PDFs, Code 128 barcodes, FIFO pharmacy, TV queue & **350+ tests** |
-| [**Tech Retail Ecommerce**](https://github.com/SH4RTH4K/ecommerce) | `Laravel 13` · `PHP 8.3+` · `Blade` · `Bootstrap` · `MySQL` | White-label tech retail store featuring PC Builder, specs comparison, EMI plans, multi-location inventory, warranty/lot tracking, CRM campaigns & signed webhooks |
-| [**Corporate CMS & Portfolio**](https://github.com/SH4RTH4K/company_portfolio) | `Laravel 13` · `Tailwind 4` · `Vite 8` | Modular corporate/agency CMS covering service divisions, AMC packages, portfolio, lead capture, SEO redirects, 404 logs, recycle bin, audit trails & RBAC |
-| [**Portfolio Admin Panel**](https://github.com/SH4RTH4K/Portfolio-Admin-Panel-Python) | `Python` · `Django` · `Bootstrap` · `SQLite` | Customizable Django CMS to manage and publish portfolio projects, skills, experience, and media without touching code |
+| **CartVantage** *(Commerce Operations)* | `Laravel 13` · `React 19` · `Inertia 3` · `Tailwind 4` · `MySQL` | Full commerce workspace: storefront, bulk catalog review, courier API adapters (Steadfast/Pathao/RedX), IP/device/phone fraud controls, abandoned cart recovery & staff RBAC |
+| **RemediQ** *(Dual-Mode Clinical EHR)* | `Laravel 13` · `React 18` · `Inertia 2` · `Tailwind` · `PHPUnit` | Homeopathy & Allopathy EHR: repertory rubric grading, immutable prescriptions, bilingual EN/BN PDFs, Code 128 barcodes, FIFO pharmacy, TV queue display & **350+ automated tests** |
+| **Tech Retail E-Commerce** | `Laravel 13` · `PHP 8.3+` · `Blade` · `Bootstrap` · `MySQL` | White-label tech retail store featuring PC Builder, specs comparison, EMI plans, multi-location inventory, warranty/lot tracking, CRM campaigns & signed webhooks |
+| **Corporate & Agency CMS** | `Laravel 13` · `Tailwind 4` · `Vite 8` | Modular business CMS covering service divisions, AMC packages, portfolio, lead capture, SEO redirects, 404 logs, recycle bin, audit trails & RBAC |
+| **Portfolio Admin CMS** | `Python` · `Django` · `Bootstrap` · `SQLite` | Customizable Django admin panel to manage and publish portfolio projects, skills, experience, and media without touching code |
 
 ---
 
-### 🔒 Enterprise & Private Architecture Highlights
-Alongside open-source repositories, I architect and lead production enterprise platforms across HR, document automation, and IT operations:
+### 🏢 Enterprise Systems Architecture
+Alongside commercial web products, I architect and lead production enterprise systems across HR, document automation, and IT operations:
 
 | System | Architecture & Stack | Key Capabilities |
 | :--- | :--- | :--- |
