@@ -1,12 +1,13 @@
 <div align="center">
   <h1>Hi, I'm Sharthak 👋</h1>
-  <h3>Md. Gani-Ud-Doula (Sharthak) · Deputy Director (IT) & Full-Stack Software Architect</h3>
+  <h3>Md. Gani Ud Doula (Sharthak) · CEO, <a href="https://zerogravities.com">Zero Gravities Ltd.</a> · Project Manager &amp; Full-Stack Architect</h3>
   <p>
-    <strong>13+ years</strong> of IT leadership and full-stack engineering experience (since 2012) — building production-ready
-    <strong>E-Commerce Workspaces, Multi-Tenant SaaS, Clinical EHRs,</strong> and <strong>Enterprise Platforms</strong>
-    with Laravel, React, Django, and PostgreSQL.
+    <strong>14+ years</strong> of IT leadership (since 2012) across <strong>Project Management, Software Business Analysis, Data Migration &amp; UAT</strong>
+    and <strong>Full-Stack Engineering</strong> — building production-ready
+    <strong>SaaS, E-Commerce, Clinical EHR,</strong> and <strong>Enterprise Platforms</strong>.
   </p>
   <p>
+    <a href="https://zerogravities.com"><img src="https://img.shields.io/badge/Company-Zero_Gravities_Ltd.-0EA5E9?style=for-the-badge" alt="Zero Gravities"></a>
     <a href="https://sharthak.com"><img src="https://img.shields.io/badge/Portfolio-sharthak.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
     <a href="https://www.linkedin.com/in/sharthak"><img src="https://img.shields.io/badge/LinkedIn-in%2Fsharthak-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
     <a href="mailto:md.sharthak.hasan@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -17,19 +18,20 @@
     -->
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Available_for-International_Freelance_%26_Consulting-16A34A?style=flat-square" alt="Availability">
-    <img src="https://img.shields.io/badge/Workflow-Spec--Driven_%26_AI--Accelerated-2563EB?style=flat-square" alt="Workflow">
-    <img src="https://img.shields.io/badge/Deploy-cPanel_%26_Cloud%2FVPS_Ready-FF6C2C?style=flat-square" alt="Hosting">
+    <img src="https://img.shields.io/badge/Experience-14%2B_Years-0F766E?style=flat-square" alt="Experience">
+    <img src="https://img.shields.io/badge/Freelance_%26_Consulting-Open_Worldwide-16A34A?style=flat-square" alt="Availability">
+    <img src="https://img.shields.io/badge/Workflow-PM_%2B_BA_%2B_Spec--Driven-2563EB?style=flat-square" alt="Workflow">
+    <img src="https://img.shields.io/badge/Deploy-cPanel_%26_VPS_Ready-FF6C2C?style=flat-square" alt="Hosting">
   </p>
 </div>
 
 ---
 
-### 🚀 What I Engineer
-- **Full-Stack SaaS & Web Platforms:** Laravel 11–13 (PHP 8.3+), React 18/19, Inertia.js, Livewire 4, Tailwind CSS, PostgreSQL 17, and MySQL 8
-- **Python & Enterprise Backend Systems:** Python 3.12+, Django 5/6, Django REST Framework, Tesseract OCR, SLA escalations, and document automation
-- **E-Commerce & Clinical Platforms:** Custom storefronts, PC builders, courier/payment integrations, fraud controls, clinical EHRs, bilingual PDFs, and FIFO pharmacy inventory
-- **Spec-Driven, Tested Delivery:** Structured **PRD → TRD → Schema → Implementation → Automated Testing** (`PHPUnit` & `Playwright`), ready for **cPanel shared hosting** and **VPS / Cloud servers**
+### 🚀 What I Bring to Your Project
+- **Project Management & Executive Leadership:** End-to-end delivery as CEO of **[Zero Gravities Ltd.](https://zerogravities.com)** and former Project Manager — stakeholder alignment, sprint/milestone control, team leadership, and SLA-backed IT operations
+- **Software Business Analysis & System Design:** Translating real-world workflows and business rules into unambiguous PRDs, system specs, and clean database schemas before coding begins
+- **Full-Stack Web & SaaS Engineering:** Laravel 11–13 (PHP 8.3+), React 18/19, Inertia.js, Livewire 4, Tailwind CSS, Python 3.12+, Django 5/6, PostgreSQL 17, and MySQL 8
+- **Legacy Data Migration, UAT & Rollout:** Data mapping, cleansing, reconciliation, structured User Acceptance Testing (UAT), automated tests (`PHPUnit` & `Playwright`), and cPanel / VPS / Cloud deployment
 
 ---
 
@@ -38,22 +40,35 @@
 
 | Platform | Stack | Highlights |
 | :--- | :--- | :--- |
+| **Corporate & Agency CMS** · [Live Site ↗](https://zerogravities.com) | `Laravel 13` · `Bootstrap 5` · `Tailwind 4` · `Vite 8` | Bilingual (`EN`/`BN`) enterprise web & AMC platform powering **Zero Gravities Ltd.** — service divisions, SLA packages, hardware catalog, SEO redirects, audit trails & RBAC |
 | **CartVantage** *(Commerce Operations)* | `Laravel 13` · `React 19` · `Inertia 3` · `Tailwind 4` · `MySQL` | Full commerce workspace: storefront, bulk catalog review, courier API adapters (Steadfast/Pathao/RedX), IP/device/phone fraud controls, abandoned cart recovery & staff RBAC |
 | **RemediQ** *(Dual-Mode Clinical EHR)* | `Laravel 13` · `React 18` · `Inertia 2` · `Tailwind` · `PHPUnit` | Homeopathy & Allopathy EHR: repertory rubric grading, immutable prescriptions, bilingual EN/BN PDFs, Code 128 barcodes, FIFO pharmacy, TV queue display & **350+ automated tests** |
 | **Tech Retail E-Commerce** | `Laravel 13` · `PHP 8.3+` · `Blade` · `Bootstrap` · `MySQL` | White-label tech retail store featuring PC Builder, specs comparison, EMI plans, multi-location inventory, warranty/lot tracking, CRM campaigns & signed webhooks |
-| **Corporate & Agency CMS** | `Laravel 13` · `Tailwind 4` · `Vite 8` | Modular business CMS covering service divisions, AMC packages, portfolio, lead capture, SEO redirects, 404 logs, recycle bin, audit trails & RBAC |
 | **Portfolio Admin CMS** | `Python` · `Django` · `Bootstrap` · `SQLite` | Customizable Django admin panel to manage and publish portfolio projects, skills, experience, and media without touching code |
 
 ---
 
 ### 🏢 Enterprise Systems Architecture
-Alongside commercial web products, I architect and lead production enterprise systems across HR, document automation, and IT operations:
+Alongside commercial web products, I architect and lead enterprise platforms across HR, document automation, and IT operations:
 
 | System | Architecture & Stack | Key Capabilities |
 | :--- | :--- | :--- |
 | **Multi-Tenant SaaS HRM & Payroll** | `Laravel 13` · `PostgreSQL 17` · `Livewire 4` · `Playwright` | Zero-Trust Row-Level Security (`RLS`), Fortify TOTP MFA, statutory payroll with `BigDecimal` math, attendance & asset tracking |
 | **Enterprise Document Management (DMS)** | `Python 3.12+` · `Django 6` · `DRF` · `MySQL` · `Tesseract OCR` | Document versioning, checkout/check-in, OCR indexing, digital signatures, 2FA & expiring password-protected share links |
 | **IT Support & SLA Ticketing** | `Django 6` · `MySQL` · `Bootstrap` | Hybrid RBAC, concurrency-safe yearly issue numbering, automated SLA escalations, email alerts & multi-file attachments |
+
+---
+
+### 💼 Leadership, Experience & Training
+
+| Role / Credential | Organization | Period | Focus |
+| :--- | :--- | :--- | :--- |
+| **Chief Executive Officer (CEO)** | [Zero Gravities Ltd.](https://zerogravities.com) | Current | Custom ERP/software delivery, 24/7 Managed IT/AMC, cloud cybersecurity & enterprise infrastructure |
+| **Deputy Director (IT)** | TMSS | 2021 – 2026 | Led Automation Team for multi-tier microfinance ERP rollout, BA specs, data migration & UAT |
+| **Assistant Director (IT)** | TMSS | 2016 – 2021 | Field operations automation, business requirements, UAT & enterprise support |
+| **Project Manager / Senior Exec & Key Account** | DataSoft Systems Bangladesh Ltd. | 2013 – 2016 | Project management, client requirement analysis, rollout planning, implementation & training |
+| **Assistant Manager (IT)** | DABI Moulik Unnayan Sangstha | 2012 – 2013 | Microfinance software support, hardware & network administration |
+| **Education & Technical Training** | BIIT · Creative IT · Triangle | 2011 – 2026 | Diploma in Computer (2012), Web Dev with Python & Django (2026), CCNA & RedHat Linux ISP |
 
 ---
 
@@ -69,14 +84,16 @@ Alongside commercial web products, I architect and lead production enterprise sy
 
 ### 🤝 How We Work Together
 
-| 1. Spec & Schema First | 2. Staging Subdomain Previews | 3. Clean Handover & Deploy |
+| 1. Business Analysis & Plan | 2. Staging Subdomain Previews | 3. UAT, Handover & Deploy |
 | :--- | :--- | :--- |
-| Clear PRD, user flow, and database schema before coding starts. | Milestone-driven live previews so you can test every feature early. | Automated tests, documentation, and deployment to cPanel, VPS, or cloud. |
+| Clear PRD, project milestones, business rules, and database schema upfront. | Milestone-driven live previews so you can validate every workflow early. | Structured UAT, automated tests, data migration, and cPanel/VPS/cloud deploy. |
 
 <div align="center">
   <p>
-    📩 <a href="mailto:md.sharthak.hasan@gmail.com"><strong>md.sharthak.hasan@gmail.com</strong></a> ·
+    📍 Dhaka, Bangladesh (Remote Worldwide) ·
+    🏢 <a href="https://zerogravities.com"><strong>zerogravities.com</strong></a> ·
     🌐 <a href="https://sharthak.com"><strong>sharthak.com</strong></a> ·
-    💼 <a href="https://www.linkedin.com/in/sharthak"><strong>linkedin.com/in/sharthak</strong></a>
+    💼 <a href="https://www.linkedin.com/in/sharthak"><strong>linkedin.com/in/sharthak</strong></a> ·
+    📩 <a href="mailto:md.sharthak.hasan@gmail.com"><strong>md.sharthak.hasan@gmail.com</strong></a>
   </p>
 </div>
