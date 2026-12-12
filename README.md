@@ -8,13 +8,14 @@
   </p>
   <p>
     <a href="https://zerogravities.com"><img src="https://img.shields.io/badge/Company-Zero_Gravities_Ltd.-0EA5E9?style=for-the-badge" alt="Zero Gravities"></a>
+    <a href="https://www.fiverr.com/sh4rth4k"><img src="https://img.shields.io/badge/Fiverr-Hire_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
+    <a href="https://www.freelancer.com/u/Sharthak"><img src="https://img.shields.io/badge/Freelancer-@Sharthak-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white" alt="Freelancer.com"></a>
     <a href="https://sharthak.com"><img src="https://img.shields.io/badge/Portfolio-sharthak.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
     <a href="https://www.linkedin.com/in/sharthak"><img src="https://img.shields.io/badge/LinkedIn-in%2Fsharthak-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
     <a href="mailto:md.sharthak.hasan@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
     <a href="https://twitter.com/Sh4rth4k"><img src="https://img.shields.io/badge/X-@Sh4rth4k-111827?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-    <!-- Uncomment once your Upwork & Fiverr profiles are live:
+    <!-- Uncomment once your Upwork profile is verified:
     <a href="YOUR_UPWORK_URL"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
-    <a href="YOUR_FIVERR_URL"><img src="https://img.shields.io/badge/Fiverr-Order%20a%20Gig-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
     -->
   </p>
   <p>
@@ -91,9 +92,11 @@ Alongside commercial web products, I architect and lead enterprise platforms acr
 <div align="center">
   <p>
     📍 Dhaka, Bangladesh (Remote Worldwide) ·
+    🟢 <a href="https://www.fiverr.com/sh4rth4k"><strong>Fiverr</strong></a> ·
+    🔵 <a href="https://www.freelancer.com/u/Sharthak"><strong>Freelancer</strong></a> ·
     🏢 <a href="https://zerogravities.com"><strong>zerogravities.com</strong></a> ·
     🌐 <a href="https://sharthak.com"><strong>sharthak.com</strong></a> ·
-    💼 <a href="https://www.linkedin.com/in/sharthak"><strong>linkedin.com/in/sharthak</strong></a> ·
-    📩 <a href="mailto:md.sharthak.hasan@gmail.com"><strong>md.sharthak.hasan@gmail.com</strong></a>
+    💼 <a href="https://www.linkedin.com/in/sharthak"><strong>LinkedIn</strong></a> ·
+    📩 <a href="mailto:md.sharthak.hasan@gmail.com"><strong>Email</strong></a>
   </p>
 </div>
