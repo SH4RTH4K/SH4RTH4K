@@ -7,22 +7,22 @@
     <strong>SaaS, E-Commerce, Clinical EHR,</strong> and <strong>Enterprise Platforms</strong>.
   </p>
   <p>
-    <a href="https://zerogravities.com"><img src="https://img.shields.io/badge/Company-Zero_Gravities_Ltd.-0EA5E9?style=for-the-badge" alt="Zero Gravities"></a>
-    <a href="https://www.fiverr.com/sh4rth4k"><img src="https://img.shields.io/badge/Fiverr-Hire_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
-    <a href="https://www.freelancer.com/u/Sharthak"><img src="https://img.shields.io/badge/Freelancer-@Sharthak-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white" alt="Freelancer.com"></a>
-    <a href="https://sharthak.com"><img src="https://img.shields.io/badge/Portfolio-sharthak.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-    <a href="https://www.linkedin.com/in/sharthak"><img src="https://img.shields.io/badge/LinkedIn-in%2Fsharthak-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-    <a href="mailto:md.sharthak.hasan@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20%2F%20Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-    <a href="https://twitter.com/Sh4rth4k"><img src="https://img.shields.io/badge/X-@Sh4rth4k-111827?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+    <a href="https://zerogravities.com"><img src="assets/badges/company.svg" alt="Zero Gravities"></a>
+    <a href="https://www.fiverr.com/sh4rth4k"><img src="assets/badges/fiverr.svg" alt="Fiverr"></a>
+    <a href="https://www.freelancer.com/u/Sharthak"><img src="assets/badges/freelancer.svg" alt="Freelancer.com"></a>
+    <a href="https://sharthak.com"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
+    <a href="https://www.linkedin.com/in/sharthak"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+    <a href="mailto:md.sharthak.hasan@gmail.com"><img src="assets/badges/email.svg" alt="Email"></a>
+    <a href="https://twitter.com/Sh4rth4k"><img src="assets/badges/x.svg" alt="X"></a>
     <!-- Uncomment once your Upwork profile is verified:
     <a href="YOUR_UPWORK_URL"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
     -->
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Experience-14%2B_Years-0F766E?style=flat-square" alt="Experience">
-    <img src="https://img.shields.io/badge/Freelance_%26_Consulting-Open_Worldwide-16A34A?style=flat-square" alt="Availability">
-    <img src="https://img.shields.io/badge/Workflow-PM_%2B_BA_%2B_Spec--Driven-2563EB?style=flat-square" alt="Workflow">
-    <img src="https://img.shields.io/badge/Deploy-cPanel_%26_VPS_Ready-FF6C2C?style=flat-square" alt="Hosting">
+    <img src="assets/badges/experience.svg" alt="Experience">
+    <img src="assets/badges/availability.svg" alt="Availability">
+    <img src="assets/badges/workflow.svg" alt="Workflow">
+    <img src="assets/badges/deploy.svg" alt="Hosting">
   </p>
 </div>
 
@@ -77,9 +77,9 @@ Alongside commercial web products, I architect and lead enterprise platforms acr
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Backend & Languages** | ![PHP](https://img.shields.io/badge/PHP_8.3+-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel_13-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python_3.12+-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django_6-092E20?style=flat-square&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
-| **Frontend & UI** | ![React](https://img.shields.io/badge/React_18%2F19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire_4-FB70A9?style=flat-square&logo=livewire&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
-| **Data, Testing & Ops** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_17-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![Linux](https://img.shields.io/badge/Linux_%2F_RedHat-FCC624?style=flat-square&logo=linux&logoColor=black) ![cPanel](https://img.shields.io/badge/cPanel_Ready-FF6C2C?style=flat-square&logo=cpanel&logoColor=white) |
+| **Backend & Languages** | ![PHP](assets/badges/php.svg) ![Laravel](assets/badges/laravel.svg) ![Python](assets/badges/python.svg) ![Django](assets/badges/django.svg) ![Node.js](assets/badges/nodejs.svg) |
+| **Frontend & UI** | ![React](assets/badges/react.svg) ![Inertia.js](assets/badges/inertia.svg) ![Livewire](assets/badges/livewire.svg) ![TailwindCSS](assets/badges/tailwindcss.svg) ![Bootstrap](assets/badges/bootstrap.svg) ![Vite](assets/badges/vite.svg) |
+| **Data, Testing & Ops** | ![PostgreSQL](assets/badges/postgresql.svg) ![MySQL](assets/badges/mysql.svg) ![MongoDB](assets/badges/mongodb.svg) ![Playwright](assets/badges/playwright.svg) ![Linux](assets/badges/linux.svg) ![cPanel](assets/badges/cpanel.svg) |
 
 ---
 
