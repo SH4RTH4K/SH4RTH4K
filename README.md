@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Sharthak 👋</h1>
-  <h3>Md. Gani Ud Doula (Sharthak) · CEO, <a href="https://zerogravities.com">Zero Gravities Ltd.</a> · Project Manager &amp; Full-Stack Architect</h3>
+  <h3>Md. Gani Ud Doula (Sharthak) · CEO, <a href="https://zerogravities.com">Zero Gravities</a> · Project Manager &amp; Full-Stack Architect</h3>
   <p>
     <strong>14+ years</strong> of IT leadership (since 2012) across <strong>Project Management, Software Business Analysis, Data Migration &amp; UAT</strong>
     and <strong>Full-Stack Engineering</strong> — building production-ready
@@ -24,7 +24,7 @@
 ---
 
 ### 🚀 What I Bring to Your Project
-- **Project Management & Executive Leadership:** End-to-end delivery as CEO of **[Zero Gravities Ltd.](https://zerogravities.com)** and former Project Manager — stakeholder alignment, sprint/milestone control, team leadership, and SLA-backed IT operations
+- **Project Management & Executive Leadership:** End-to-end delivery as CEO of **[Zero Gravities](https://zerogravities.com)** and former Project Manager — stakeholder alignment, sprint/milestone control, team leadership, and SLA-backed IT operations
 - **Software Business Analysis & System Design:** Translating real-world workflows and business rules into unambiguous PRDs, system specs, and clean database schemas before coding begins
 - **Full-Stack Web & SaaS Engineering:** Laravel 11–13 (PHP 8.3+), React 18/19, Inertia.js, Livewire 4, Tailwind CSS, Python 3.12+, Django 5/6, PostgreSQL 17, and MySQL 8
 - **Legacy Data Migration, UAT & Rollout:** Data mapping, cleansing, reconciliation, structured User Acceptance Testing (UAT), automated tests (`PHPUnit` & `Playwright`), and cPanel / VPS / Cloud deployment
@@ -36,7 +36,7 @@
 
 | Platform | Stack | Highlights |
 | :--- | :--- | :--- |
-| **Corporate & Agency CMS** · [Live Site ↗](https://zerogravities.com) | `Laravel 13` · `Bootstrap 5` · `Tailwind 4` · `Vite 8` | Bilingual (`EN`/`BN`) enterprise web & AMC platform powering **Zero Gravities Ltd.** — service divisions, SLA packages, hardware catalog, SEO redirects, audit trails & RBAC |
+| **Corporate & Agency CMS** · [Live Site ↗](https://zerogravities.com) | `Laravel 13` · `Bootstrap 5` · `Tailwind 4` · `Vite 8` | Bilingual (`EN`/`BN`) enterprise web & AMC platform powering **Zero Gravities** — service divisions, SLA packages, hardware catalog, SEO redirects, audit trails & RBAC |
 | **CartVantage** *(Commerce Operations)* | `Laravel 13` · `React 19` · `Inertia 3` · `Tailwind 4` · `MySQL` | Full commerce workspace: storefront, bulk catalog review, courier API adapters (Steadfast/Pathao/RedX), IP/device/phone fraud controls, abandoned cart recovery & staff RBAC |
 | **RemediQ** *(Dual-Mode Clinical EHR)* | `Laravel 13` · `React 18` · `Inertia 2` · `Tailwind` · `PHPUnit` | Homeopathy & Allopathy EHR: repertory rubric grading, immutable prescriptions, bilingual EN/BN PDFs, Code 128 barcodes, FIFO pharmacy, TV queue display & **350+ automated tests** |
 | **Tech Retail E-Commerce** | `Laravel 13` · `PHP 8.3+` · `Blade` · `Bootstrap` · `MySQL` | White-label tech retail store featuring PC Builder, specs comparison, EMI plans, multi-location inventory, warranty/lot tracking, CRM campaigns & signed webhooks |
@@ -59,7 +59,7 @@ Alongside commercial web products, I architect and lead enterprise platforms acr
 
 | Role / Credential | Organization | Period | Focus |
 | :--- | :--- | :--- | :--- |
-| **Chief Executive Officer (CEO)** | [Zero Gravities Ltd.](https://zerogravities.com) | Current | Custom ERP/software delivery, 24/7 Managed IT/AMC, cloud cybersecurity & enterprise infrastructure |
+| **Chief Executive Officer (CEO)** | [Zero Gravities](https://zerogravities.com) | Current | Custom ERP/software delivery, 24/7 Managed IT/AMC, cloud cybersecurity & enterprise infrastructure |
 | **Deputy Director (IT)** | TMSS | 2021 – 2026 | Led Automation Team for multi-tier microfinance ERP rollout, BA specs, data migration & UAT |
 | **Assistant Director (IT)** | TMSS | 2016 – 2021 | Field operations automation, business requirements, UAT & enterprise support |
 | **Project Manager / Senior Exec & Key Account** | DataSoft Systems Bangladesh Ltd. | 2013 – 2016 | Project management, client requirement analysis, rollout planning, implementation & training |
