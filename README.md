@@ -8,19 +8,14 @@
   </p>
   <p>
     <a href="https://zerogravities.com"><img src="assets/badges/company.svg" alt="Zero Gravities"></a>
-    <a href="https://www.fiverr.com/sh4rth4k"><img src="assets/badges/fiverr.svg" alt="Fiverr"></a>
-    <a href="https://www.freelancer.com/u/Sharthak"><img src="assets/badges/freelancer.svg" alt="Freelancer.com"></a>
     <a href="https://sharthak.com"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
     <a href="https://www.linkedin.com/in/sharthak"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
     <a href="mailto:md.sharthak.hasan@gmail.com"><img src="assets/badges/email.svg" alt="Email"></a>
     <a href="https://twitter.com/Sh4rth4k"><img src="assets/badges/x.svg" alt="X"></a>
-    <!-- Uncomment once your Upwork profile is verified:
-    <a href="YOUR_UPWORK_URL"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
-    -->
   </p>
   <p>
     <img src="assets/badges/experience.svg" alt="Experience">
-    <img src="assets/badges/availability.svg" alt="Availability">
+    <img src="assets/badges/consulting.svg" alt="Consulting">
     <img src="assets/badges/workflow.svg" alt="Workflow">
     <img src="assets/badges/deploy.svg" alt="Hosting">
   </p>
@@ -92,8 +87,6 @@ Alongside commercial web products, I architect and lead enterprise platforms acr
 <div align="center">
   <p>
     📍 Dhaka, Bangladesh (Remote Worldwide) ·
-    🟢 <a href="https://www.fiverr.com/sh4rth4k"><strong>Fiverr</strong></a> ·
-    🔵 <a href="https://www.freelancer.com/u/Sharthak"><strong>Freelancer</strong></a> ·
     🏢 <a href="https://zerogravities.com"><strong>zerogravities.com</strong></a> ·
     🌐 <a href="https://sharthak.com"><strong>sharthak.com</strong></a> ·
     💼 <a href="https://www.linkedin.com/in/sharthak"><strong>LinkedIn</strong></a> ·
